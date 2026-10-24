@@ -5,7 +5,7 @@ description: 调整现有观远 Guandata BI 看板的分区、卡片宽高、图
 
 # 观远 BI 布局调整
 
-先阅读 [布局规范](references/layout-guide.md)，按实际业务和屏幕宽度选用其中的分区基线。参考图与已验证参数属于“线下订单量分析”实例，不能视为所有 BI 页面的固定模板。
+先阅读 [布局规范](references/layout-guide.md) 和 [配色规范](references/color-guide.md)，按实际业务和屏幕宽度选用其中的分区基线与颜色语义。参考图与已验证参数属于具体看板实例，不能视为所有 BI 页面的固定模板。
 
 ## 执行原则
 
